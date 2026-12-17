@@ -3,10 +3,10 @@
 > A simple, gamified chore tracker for families. Kids tap their chores, earn points, level up and keep streaks; parents manage chores, rewards and allowance. Works in the browser and on iPhone, iPad and Android. Made by Dev Cabin Technologies (https://devcabin.tech).
 
 ## Pages
-- [Home](https://chores.devcabin.tech/): what it does, how it works and pricing
+- [The app](https://chores.devcabin.tech/): the chore tracker itself (also at /app)
+- [About and pricing](https://chores.devcabin.tech/landing.html): what it does, how it works and pricing
 - [Live demo](https://chores.devcabin.tech/demo): interactive demo, no signup needed
 - [Compared with Skylight](https://chores.devcabin.tech/compare): runs on devices you already own, no hardware to buy
-- [Open the app](https://chores.devcabin.tech/app)
 
 ## How it works
 1. Add your kids: each gets an avatar, color and tailored chore list, toddlers to teens.
