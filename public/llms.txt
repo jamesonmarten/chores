@@ -1,0 +1,27 @@
+# Family Chores & More
+
+> A simple, gamified chore tracker for families. Kids tap their chores, earn points, level up and keep streaks; parents manage chores, rewards and allowance. Works in the browser and on iPhone, iPad and Android. Made by Dev Cabin Technologies (https://devcabin.tech).
+
+## Pages
+- [Home](https://chores.devcabin.tech/): what it does, how it works and pricing
+- [Live demo](https://chores.devcabin.tech/demo): interactive demo, no signup needed
+- [Compared with Skylight](https://chores.devcabin.tech/compare): runs on devices you already own, no hardware to buy
+- [Open the app](https://chores.devcabin.tech/app)
+
+## How it works
+1. Add your kids: each gets an avatar, color and tailored chore list, toddlers to teens.
+2. Set the chores: pick from suggestions or make your own, set point values and allowance amounts.
+3. Kids tap their chores, earn points, level up, unlock streaks and find hidden Easter eggs.
+
+## Features
+- Points, levels, streaks and Easter eggs
+- Calendar view (month and week) with per-kid progress
+- Allowance tracking with per-kid rates and history
+- Parent PIN so kids can't change settings
+- History log of who did what, when, and what they earned
+- Installs as a home-screen app; no hardware required
+
+## Pricing (from the home page)
+- Free trial: full access for 7 days, no card
+- Family Pro: $6/month, cancel anytime
+- Refer a friend and you both get a free month

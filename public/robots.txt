@@ -1,0 +1,71 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /snapshot.html
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /snapshot.html
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /snapshot.html
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+Disallow: /snapshot.html
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /snapshot.html
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /snapshot.html
+
+User-agent: Claude-User
+Allow: /
+Disallow: /api/
+Disallow: /snapshot.html
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /snapshot.html
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /api/
+Disallow: /snapshot.html
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /snapshot.html
+
+User-agent: CCBot
+Allow: /
+Disallow: /api/
+Disallow: /snapshot.html
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+Disallow: /snapshot.html
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /snapshot.html
+
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+Disallow: /snapshot.html
+
+Sitemap: https://chores.devcabin.tech/sitemap.xml
